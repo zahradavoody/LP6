@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>DoriumLand | Final Landing Page</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "primary": "#13ec5b",
+                "accent-blue": "#0ea5e9",
+                "light-green-1": "#f0fdf4",
+                "light-green-2": "#ecfdf5",
+                "light-green-3": "#f7fee7",
+                "light-green-4": "#f0fdfa",
+                "light-green-5": "#f5f3ff",
+                "light-green-6": "#ecfeff",
+                "light-green-7": "#f0f9ff",
+                "light-green-8": "#fdfbe2",
+                "light-green-9": "#eff6ff",
+                "light-green-10": "#f0fdf4",
+              },
+              fontFamily: {
+                "display": ["Space Grotesk"]
+              },
+              borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "3xl": "1.5rem"},
+            },
+          },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body { font-family: 'Space Grotesk', sans-serif; }
+        .btn-3d {
+            @apply relative transition-all duration-100 active:translate-y-1 active:shadow-none font-bold py-3 px-8 rounded-xl;
+        }
+        .btn-3d-primary {
+            @apply bg-primary text-slate-900 border-2 border-slate-900;
+            box-shadow: 4px 4px 0 0 #000;
+        }
+        .btn-3d-secondary {
+            @apply bg-accent-blue text-white border-2 border-slate-900;
+            box-shadow: 4px 4px 0 0 #000;
+        }
+        .btn-3d-white {
+            @apply bg-white text-slate-900 border-2 border-slate-900;
+            box-shadow: 4px 4px 0 0 #000;
+        }
+        .section-container {
+            @apply max-w-7xl mx-auto px-12 py-16 mb-8 border-[3px] border-slate-900 rounded-[3rem] relative overflow-hidden;
+        }
+        .section-question {
+            @apply absolute top-8 left-12 text-lg font-black text-slate-900 uppercase tracking-wider;
+        }
+        .tab-btn {
+            @apply px-6 py-2 rounded-full border-2 border-slate-900 font-bold transition-all;
+        }
+        .tab-btn-active {
+            @apply bg-primary text-slate-900;
+        }
+        .tab-btn-inactive {
+            @apply bg-white text-slate-400;
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-900 antialiased font-display">
+<header class="sticky top-0 z-50 bg-white border-b-2 border-slate-100">
+<div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-10 h-10 bg-primary border-2 border-slate-900 rounded-lg flex items-center justify-center">
+<span class="material-icons text-slate-900">terrain</span>
+</div>
+<span class="text-2xl font-bold tracking-tight">Dorium<span class="text-primary">Land</span></span>
+</div>
+<div class="flex items-center gap-6">
+<button class="font-bold text-slate-600 hover:text-slate-900">Login</button>
+<button class="btn-3d btn-3d-primary py-2 px-6">Sign Up</button>
+</div>
+</div>
+</header>
+<main class="py-16">
+<div class="max-w-7xl mx-auto px-6 mb-24 text-center">
+<h1 class="text-8xl font-black leading-tight mb-6">Welcome to <span class="text-primary">DoriumLand</span></h1>
+<h2 class="text-4xl font-bold text-slate-800 mb-10">Create wealth in a sustainable way</h2>
+<p class="text-xl text-slate-500 leading-relaxed max-w-3xl mx-auto">
+            The world's first sustainable digital city where ESG actions are tokenized. 
+            Join thousands of citizens transforming waste into wealth and data into impact.
+        </p>
+</div>
+<section class="section-container bg-light-green-1">
+<span class="section-question">Who acts?</span>
+<div class="mt-12 grid lg:grid-cols-2 gap-16 items-center">
+<div>
+<div class="flex flex-wrap gap-3 mb-10">
+<button class="tab-btn tab-btn-active">Citizens</button>
+<button class="tab-btn tab-btn-inactive">Enterprises</button>
+<button class="tab-btn tab-btn-inactive">Investors</button>
+<button class="tab-btn tab-btn-inactive">NGOs</button>
+<button class="tab-btn tab-btn-inactive">Community</button>
+</div>
+<h3 class="text-4xl font-black mb-6">Active Participants</h3>
+<p class="text-xl text-slate-600 leading-relaxed">
+                    Citizens are the heart of DoriumLand. By performing sustainable tasks, they validate the city's growth and receive direct Web3 rewards for their contribution to the global ecosystem.
+                </p>
+</div>
+<div class="relative">
+<img alt="Participants" class="w-full h-[400px] object-cover rounded-[2rem] border-4 border-slate-900" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfEwwAsbH-RVchaiv5dCh8pCRB7m2Mvq0dEYX_jBSRhEX4VgouFmnLoq3rCDfzG3pfRfXPQa9FWMZuqIoXaNax40zcrPIGiyOecZx3fACe8B1VtSG91wfHMNCHQKgVhiIHVnBx5dmd0B9YR6Kc2Fl--fdZ8sys4hJhGBIdn3RgUKZ56EKFI9Q_Q1ah-_-uDQgi85vsk1uzrwUUucEhghndW-eERsn-pK6spE56dLW5Q8BTJU7MlWA_hCL83zBYnCNe-QvTrYAzbGCx"/>
+</div>
+</div>
+</section>
+<section class="section-container bg-light-green-2">
+<span class="section-question">What does the city produce?</span>
+<div class="mt-12">
+<div class="max-w-2xl mb-12">
+<p class="text-2xl font-bold text-slate-800">Scaling physical impact through digital efficiency.</p>
+<p class="text-lg text-slate-600 mt-4">DoriumLand leverages DePIN networks to generate high-integrity sustainability assets that power the next generation of green finance.</p>
+</div>
+<div class="bg-white border-2 border-slate-900 rounded-[2rem] p-10 max-w-4xl mx-auto">
+<div class="flex gap-6 mb-8 border-b-2 border-slate-100 pb-6">
+<button class="text-xl font-black border-b-4 border-primary">Biofuel</button>
+<button class="text-xl font-bold text-slate-400">ESG Data</button>
+<button class="text-xl font-bold text-slate-400">ESG Report</button>
+</div>
+<div class="grid md:grid-cols-2 gap-8 items-center">
+<p class="text-slate-600 italic">"Our processing plants convert organic waste into high-grade biofuel, creating a tangible physical backbone for our digital economy."</p>
+<img alt="Biofuel production" class="w-full h-48 object-cover rounded-xl border-2 border-slate-900" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBc1zCO6TEAXmtOmJtjTO0T4Of5VivGqLLLyh9657imS1sbhmjxEatqvOkbRn6uH8NxWpFLZV0khts8_rbnLC4XTqfcPyrwH6mnzYwGXF_p7R2zBSRlNiDNS1-IFmlrqRTEj_A8y2e-G6hzaiHRQMwWknIi1l6Dele2EQttvPdlwZ5JmNecvJSznWoFcBdmZ78gUHTLLn2MgF03fPpm6NDIMYedjo1Gu9mPAgztUX8YSdcmNr8lo8QpdWX_usAjaNL8M_H9IyPN6WlU"/>
+</div>
+</div>
+</div>
+</section>
+<section class="section-container bg-light-green-3">
+<span class="section-question">What services are available?</span>
+<div class="mt-12 flex flex-col md:flex-row justify-between items-end gap-12">
+<div class="md:w-2/3">
+<h3 class="text-4xl font-black mb-6">Specialized ESG Infrastructure</h3>
+<p class="text-xl text-slate-600 mb-8">From Maritime Carbon Calculation to Real-time ESG Scoring, we provide the tools necessary for industries to transition toward a net-zero future with transparency.</p>
+<img alt="Maritime Service" class="w-full h-64 object-cover rounded-[2rem] border-4 border-slate-900" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClX9mgrKei3DnRE8dK-PDan-UaFX6TTLi_Nf-Na4VfkYHoUkqMx20YU9_TnfBSKD__QkpFRstLTSCuud4AB8VxQX8Ty4_Iwt7yQ9qQO5nXqqSOIzQdhEkJKh6wO5Uh3ZjwkwRfbHpzKhgq1AwITHnO7Fd9Fm28_kW2VFzrTctwocpaOB6wMr2g267qhe1qTA-g0KVboQsUplMruFcLw3GCsLMoQ7eo975_nqgtEGMPSZN5cbrW_ZfliAmNV6gnqYxo9cnKHlY2PIJj"/>
+</div>
+<div class="pb-4">
+<button class="btn-3d btn-3d-secondary whitespace-nowrap">Go to Maritime Service</button>
+</div>
+</div>
+</section>
+<section class="section-container bg-light-green-4">
+<span class="section-question">How can you earn in DoriumLand?</span>
+<div class="mt-12 grid lg:grid-cols-2 gap-16">
+<div class="space-y-8">
+<div class="grid grid-cols-2 gap-4">
+<button class="tab-btn tab-btn-active text-left py-4 px-6 h-full">Waste Collection</button>
+<button class="tab-btn tab-btn-inactive text-left py-4 px-6 h-full">Data Partnership</button>
+<button class="tab-btn tab-btn-inactive text-left py-4 px-6 h-full">Gold NFT Contribution</button>
+<button class="tab-btn tab-btn-inactive text-left py-4 px-6 h-full">Device Investing</button>
+</div>
+<div class="p-8 bg-white border-2 border-slate-900 rounded-2xl">
+<p class="text-lg text-slate-700 leading-relaxed">
+                        Earn SOBZ tokens by participating in the circular economy. Every action, from collecting recyclables to providing network data, is rewarded through our automated smart contract system.
+                    </p>
+</div>
+</div>
+<div class="relative">
+<img alt="Earning" class="w-full h-full min-h-[400px] object-cover rounded-[2rem] border-4 border-slate-900" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8-c5yg5xbdxG76qOQlaiqt5_UmzDMuU4u3EKTAoipCtCCAn0QNQEqTcAD0amGhJjvWLgNVjbWDd2LAFwu7flQVPeZpsb02WUvdXgO2C0mfrksQwSGKriRFQA5Z372h_n16mieegoFWmRYvwMFEbKjLK6jRUcJlinggD_r4Vq0OGKnXWlcgqPi0e67tP7xCMWQEhrmeq6JsxaIDm4uui-J62Zyz2VwEwNFl00lMye7hfMYh6948-FwQPTxaQrCP2LpREcF1ld5Z6Ac"/>
+</div>
+</div>
+</section>
+<section class="section-container bg-light-green-5">
+<span class="section-question">What’s the money in this city?</span>
+<div class="mt-12 flex flex-col md:flex-row items-center gap-16">
+<div class="md:w-1/2 relative">
+<img alt="SOBZ Token" class="w-full h-[450px] object-cover rounded-[2rem] border-4 border-slate-900" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB10GvEGExonQn88pzwQfH8jgr1kTx9_MTnk098D5CkJX7EtFELZzY3nJBrV33NbTl22aw8kv5PkJDl_hyn7Qhg6XDIWLcdYCvYiB0uiZ19WiswmlItfwKyzFe2BkVGhYG18zei9a-7pRlJXDgfjA_szjPJGlhkehw_GNdEOnX796G8UA90idcweWaACGcPCdRUn86tsmV2BUHu5DTsD1Y7LMOJnHtpbCsyooyp5GijOuNM3mKq0gyxdmGBWnFD-dmRodKtfy_K-z_W"/>
+<div class="absolute -bottom-8 -right-8 w-40 h-40 bg-white p-4 rounded-full border-4 border-slate-900 flex items-center justify-center">
+<img alt="Apple tree illustration" class="w-24 h-24 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoCOE5umHzYpgqQ4NC_oIpJQeaJoWaBu_rFe4BQMGyhz1xwRyMCbSCONHQazI8_Ai5ayb0IEMUaZIj3uLIVD2i9nVacdjn1_mcjFN7JFetIk2GlgR1JAW00C8P8Goq1waLQ9xU-9uWn5KpqKOXeprdidoL_hSAwmgcTku-dMO9mrB1zkxILgoh9zlja0aR5DbzPepnG3CqBsiJB3lIqX0dma5DACC8wlofs7gQrF22_sGZEd13Gy-wFo09MtdbH_lec8xSUwvmSFuP"/>
+</div>
+</div>
+<div class="md:w-1/2">
+<h3 class="text-5xl font-black mb-8">The SOBZ Token</h3>
+<p class="text-xl text-slate-600 leading-relaxed mb-10">
+                    SOBZ is more than a currency; it's a unit of sustainable energy. Backed by real-world assets including biofuel reserves and certified carbon offsets, it facilitates all transactions within DoriumLand.
+                </p>
+<button class="btn-3d btn-3d-white">Read Whitepaper</button>
+</div>
+</div>
+</section>
+<section class="section-container bg-light-green-6">
+<span class="section-question">Where is the marketplace in DoriumLand?</span>
+<div class="mt-12">
+<div class="grid lg:grid-cols-2 gap-16 items-start">
+<div>
+<h3 class="text-4xl font-black mb-6">Unlocking Liquidity for ESG</h3>
+<p class="text-xl text-slate-600 mb-8">
+                        The Dorium Marketplace is the central hub for trading ESG assets. Securely exchange SOBZ tokens, specialized NFTs representing green infrastructure, and verified carbon credits in a peer-to-peer environment.
+                    </p>
+<img alt="Marketplace" class="w-full h-56 object-cover rounded-2xl border-2 border-slate-900" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrt6PnCPt4752hHmhnav37LQRiPWsr1gtr1jakB24qbpsZhjbUEJW7gESnNxyIG-QJgOsS1fCoHLzVp98ZMqITxrt8WWlZPw9S4T_vvDpaX04gO-Wr1tsBfs1u90bEE-hz_J9yGa5IS0m7BIlOuhjijXJFPi0U8ANPRvdjQwUf4L46KIig-wMj_eP5GARv9d5gAwDbSbUTEkpC1mIWwBGzIvBPGFNntIizw4kIHAskCWQAOQ9aJCHFrUMFLM2MgNrpSccwccROX9k9"/>
+</div>
+<div class="h-full flex flex-col justify-end items-end pb-4">
+<button class="btn-3d btn-3d-primary">Go to Marketplace</button>
+</div>
+</div>
+</div>
+</section>
+<section class="section-container bg-light-green-7">
+<span class="section-question">Who governs the city?</span>
+<div class="mt-12">
+<div class="grid lg:grid-cols-2 gap-16 items-center">
+<div class="order-2 lg:order-1">
+<img alt="Governance" class="w-full h-[350px] object-cover rounded-[2rem] border-4 border-slate-900" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfEwwAsbH-RVchaiv5dCh8pCRB7m2Mvq0dEYX_jBSRhEX4VgouFmnLoq3rCDfzG3pfRfXPQa9FWMZuqIoXaNax40zcrPIGiyOecZx3fACe8B1VtSG91wfHMNCHQKgVhiIHVnBx5dmd0B9YR6Kc2Fl--fdZ8sys4hJhGBIdn3RgUKZ56EKFI9Q_Q1ah-_-uDQgi85vsk1uzrwUUucEhghndW-eERsn-pK6spE56dLW5Q8BTJU7MlWA_hCL83zBYnCNe-QvTrYAzbGCx"/>
+</div>
+<div class="order-1 lg:order-2">
+<h3 class="text-4xl font-black mb-6">Decentralized Governance (DAO)</h3>
+<p class="text-xl text-slate-600 mb-8">
+                        DoriumLand belongs to its citizens. Through our DAO, token holders can propose, debate, and vote on key decisions affecting the city's expansion, reward structures, and environmental goals.
+                    </p>
+<button class="btn-3d btn-3d-secondary">Enter DAO</button>
+</div>
+</div>
+</div>
+</section>
+<section class="section-container bg-light-green-8">
+<span class="section-question">What is our history?</span>
+<div class="mt-16">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+<div class="aspect-square bg-white border-2 border-slate-900 rounded-3xl overflow-hidden relative group">
+<img alt="History 1" class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrt6PnCPt4752hHmhnav37LQRiPWsr1gtr1jakB24qbpsZhjbUEJW7gESnNxyIG-QJgOsS1fCoHLzVp98ZMqITxrt8WWlZPw9S4T_vvDpaX04gO-Wr1tsBfs1u90bEE-hz_J9yGa5IS0m7BIlOuhjijXJFPi0U8ANPRvdjQwUf4L46KIig-wMj_eP5GARv9d5gAwDbSbUTEkpC1mIWwBGzIvBPGFNntIizw4kIHAskCWQAOQ9aJCHFrUMFLM2MgNrpSccwccROX9k9"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-icons text-5xl text-slate-900">play_circle</span>
+</div>
+</div>
+<div class="aspect-square bg-white border-2 border-slate-900 rounded-3xl overflow-hidden relative group">
+<img alt="History 2" class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClX9mgrKei3DnRE8dK-PDan-UaFX6TTLi_Nf-Na4VfkYHoUkqMx20YU9_TnfBSKD__QkpFRstLTSCuud4AB8VxQX8Ty4_Iwt7yQ9qQO5nXqqSOIzQdhEkJKh6wO5Uh3ZjwkwRfbHpzKhgq1AwITHnO7Fd9Fm28_kW2VFzrTctwocpaOB6wMr2g267qhe1qTA-g0KVboQsUplMruFcLw3GCsLMoQ7eo975_nqgtEGMPSZN5cbrW_ZfliAmNV6gnqYxo9cnKHlY2PIJj"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-icons text-5xl text-slate-900">play_circle</span>
+</div>
+</div>
+<div class="aspect-square bg-white border-2 border-slate-900 rounded-3xl overflow-hidden relative group">
+<img alt="History 3" class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB10GvEGExonQn88pzwQfH8jgr1kTx9_MTnk098D5CkJX7EtFELZzY3nJBrV33NbTl22aw8kv5PkJDl_hyn7Qhg6XDIWLcdYCvYiB0uiZ19WiswmlItfwKyzFe2BkVGhYG18zei9a-7pRlJXDgfjA_szjPJGlhkehw_GNdEOnX796G8UA90idcweWaACGcPCdRUn86tsmV2BUHu5DTsD1Y7LMOJnHtpbCsyooyp5GijOuNM3mKq0gyxdmGBWnFD-dmRodKtfy_K-z_W"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-icons text-5xl text-slate-900">play_circle</span>
+</div>
+</div>
+<div class="aspect-square bg-white border-2 border-slate-900 rounded-3xl overflow-hidden relative group">
+<img alt="History 4" class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8-c5yg5xbdxG76qOQlaiqt5_UmzDMuU4u3EKTAoipCtCCAn0QNQEqTcAD0amGhJjvWLgNVjbWDd2LAFwu7flQVPeZpsb02WUvdXgO2C0mfrksQwSGKriRFQA5Z372h_n16mieegoFWmRYvwMFEbKjLK6jRUcJlinggD_r4Vq0OGKnXWlcgqPi0e67tP7xCMWQEhrmeq6JsxaIDm4uui-J62Zyz2VwEwNFl00lMye7hfMYh6948-FwQPTxaQrCP2LpREcF1ld5Z6Ac"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-icons text-5xl text-slate-900">play_circle</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section-container bg-light-green-9">
+<span class="section-question">Why join DoriumLand?</span>
+<div class="mt-12 flex flex-col md:flex-row items-center gap-16">
+<div class="md:w-1/2">
+<h3 class="text-5xl font-black mb-8">Build the Future of ESG</h3>
+<p class="text-xl text-slate-600 mb-12">
+                    Joining DoriumLand means securing your place in a high-growth economy that prioritizes the planet. Be a pioneer in the first digital city that proves sustainability is the ultimate wealth creator.
+                </p>
+<div class="flex">
+<button class="btn-3d btn-3d-primary text-xl px-12 py-5">Join DoriumLand</button>
+</div>
+</div>
+<div class="md:w-1/2">
+<img alt="Join us" class="w-full h-[400px] object-cover rounded-[3rem] border-4 border-slate-900" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8-c5yg5xbdxG76qOQlaiqt5_UmzDMuU4u3EKTAoipCtCCAn0QNQEqTcAD0amGhJjvWLgNVjbWDd2LAFwu7flQVPeZpsb02WUvdXgO2C0mfrksQwSGKriRFQA5Z372h_n16mieegoFWmRYvwMFEbKjLK6jRUcJlinggD_r4Vq0OGKnXWlcgqPi0e67tP7xCMWQEhrmeq6JsxaIDm4uui-J62Zyz2VwEwNFl00lMye7hfMYh6948-FwQPTxaQrCP2LpREcF1ld5Z6Ac"/>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-slate-900 text-white py-20">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid md:grid-cols-4 gap-16 mb-20">
+<div class="col-span-2">
+<div class="flex items-center gap-2 mb-8">
+<div class="w-12 h-12 bg-primary border-2 border-white rounded-xl flex items-center justify-center">
+<span class="material-icons text-slate-900">terrain</span>
+</div>
+<span class="text-3xl font-bold">DoriumLand</span>
+</div>
+<p class="text-slate-400 text-lg max-w-sm">The decentralized home for the world's most impactful sustainability initiatives.</p>
+</div>
+<div>
+<h5 class="text-xl font-bold mb-8">Ecosystem</h5>
+<ul class="space-y-4 text-slate-400">
+<li><a class="hover:text-primary transition-colors" href="#">Citizen Portal</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Marketplace</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">DAO Voting</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-xl font-bold mb-8">Community</h5>
+<ul class="space-y-4 text-slate-400">
+<li><a class="hover:text-primary transition-colors" href="#">Discord</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Twitter</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">GitHub</a></li>
+</ul>
+</div>
+</div>
+<div class="flex flex-col md:flex-row justify-between items-center pt-10 border-t border-slate-800 gap-8">
+<p class="text-slate-500">© 2024 DoriumLand Project. All rights reserved.</p>
+<div class="flex items-center gap-4 bg-slate-800 px-6 py-2 rounded-full border border-slate-700">
+<span class="w-3 h-3 bg-primary rounded-full animate-pulse"></span>
+<span class="text-sm font-bold uppercase tracking-widest">Global Network Online</span>
+</div>
+</div>
+</div>
+</footer>
+
+</body></html>
